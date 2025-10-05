@@ -28,6 +28,9 @@ elif choice == "%":
     rem_of_num= num1 % num2 
     print("Remainder of two numbers:", rem_of_num)
 
+else:
+    print("INVALID CHOICE")
+
 
 
 print("***END***")
